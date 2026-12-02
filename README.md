@@ -98,7 +98,7 @@ MERN-Stack-AI-Resume-Analyzer/
 ### 1. Clone Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone [YOUR_GITHUB_REPOSITORY_URL](https://github.com/mohadkaif122344/MERN-Stack-AI-Resume-Analyze)
 cd MERN-Stack-AI-Resume-Analyzer
 ```
 
@@ -219,6 +219,24 @@ Open the local URL displayed by Vite in your browser.
 - Never upload API keys or database credentials to GitHub.
 - Add `.env` to `.gitignore`.
 - Use strong and secure JWT secrets.
+
+## Screenshort
+<img width="1907" height="1020" alt="Screenshot 2026-12-02 210956" src="https://github.com/user-attachments/assets/862b5624-4ee0-4a02-baad-5bbdf35cf438" />
+
+<img width="1897" height="1013" alt="Screenshot 2026-12-02 211023" src="https://github.com/user-attachments/assets/f9a1c1aa-835c-47ef-93bb-a85e0fc067ce" />
+
+<img width="1897" height="1012" alt="Screenshot 2026-12-02 211052" src="https://github.com/user-attachments/assets/b5357ae2-c996-4ccc-bd56-f3c66ea98721" />
+
+<img width="1896" height="831" alt="Screenshot 2026-12-02 211106" src="https://github.com/user-attachments/assets/69dd92e9-1b61-4249-b54f-392d10e245d6" />
+
+<img width="1908" height="958" alt="Screenshot 2026-12-02 211119" src="https://github.com/user-attachments/assets/8aac16f4-46a7-442c-9147-b9580f87f0de" />
+
+<img width="1917" height="1012" alt="Screenshot 2026-12-02 211141" src="https://github.com/user-attachments/assets/0b0818f1-e530-41f3-987d-c02c40029974" />
+
+<img width="1872" height="816" alt="Screenshot 2026-12-02 211202" src="https://github.com/user-attachments/assets/2eb84896-f711-4975-9f6c-b12fb4292b0c" />
+
+<img width="1905" height="811" alt="Screenshot 2026-12-02 211230" src="https://github.com/user-attachments/assets/c4d01162-69cc-4f1b-a1f6-9bdff2565660" />
+
 
 ## Author
 
