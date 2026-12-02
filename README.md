@@ -4,6 +4,8 @@ AI Resume Analyzer is a full-stack MERN application that helps users analyze the
 
 It provides resume scoring, keyword matching, improvement suggestions, and AI-generated corrected resumes.
 
+<img width="1907" height="1020" alt="Screenshot 2026-12-02 210956" src="https://github.com/user-attachments/assets/862b5624-4ee0-4a02-baad-5bbdf35cf438" />
+
 ## Features
 
 - User Registration and Login
@@ -221,7 +223,6 @@ Open the local URL displayed by Vite in your browser.
 - Use strong and secure JWT secrets.
 
 ## Screenshort
-<img width="1907" height="1020" alt="Screenshot 2026-12-02 210956" src="https://github.com/user-attachments/assets/862b5624-4ee0-4a02-baad-5bbdf35cf438" />
 
 <img width="1897" height="1013" alt="Screenshot 2026-12-02 211023" src="https://github.com/user-attachments/assets/f9a1c1aa-835c-47ef-93bb-a85e0fc067ce" />
 
